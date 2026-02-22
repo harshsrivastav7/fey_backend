@@ -13,7 +13,7 @@ const app = express();
 
 // ✅ Middleware — CORS pehle hona chahiye
 app.use(cors({
-  origin: ["http://localhost:5173", "http://localhost:3000"],
+  origin: ["http://localhost:5173", "http://localhost:3000","https://fey-crm.netlify.app"],
   methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
   credentials: true
 }));
